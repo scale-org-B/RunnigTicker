@@ -1,0 +1,46 @@
+<html>
+
+<body link="#00FFFF" vlink="#FFFFFF" alink="#008080">
+
+<table border="0" width="100%" height="351" style="font-family: Tahoma; font-size: 10pt; color: #FFFFFF">
+	<tr>
+		<td bgcolor="#224F90">
+		<table border="0" width="100%" cellpadding="15" cellspacing="0" style="font-family: Tahoma; font-size: 10pt; color: #FFFFFF">
+			<tr>
+				<td width="100%" style="color: #FFFFFF" align="right"><b>ILCH &amp; 
+				CCS - Notification!</b></td>
+			</tr>
+		</table>
+		</td>
+	</tr>
+	<tr>
+		<td bgcolor="#946EA9" align="left" valign="top">
+		<table border="0" width="100%" height="100%" cellpadding="55" style="font-family: Tahoma; font-size: 10pt; color: #FFFFFF">
+			<tr>
+				<td width="100%" height="100%"><b>Dear User,</b><br>
+				<br>
+				<div style="margin-left:5em">
+					${notificationBean.text}
+				</div>
+				<br>
+				<br>
+				Thank You.</td>
+			</tr>
+		</table>
+		</td>
+	</tr>
+	<tr>
+		<td bgcolor="#224F90">
+		<table border="0" width="100%" cellpadding="15" cellspacing="0">
+			<tr>
+				<td width="100%" style="color: #C0C0C0; font-size:8pt; font-family:Tahoma" align="center">
+				All Rights Reserved. A Product of AlliBilli.com</td>
+			</tr>
+		</table>
+		</td>
+	</tr>
+</table>
+
+</body>
+
+</html>
